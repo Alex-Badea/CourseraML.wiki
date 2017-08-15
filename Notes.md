@@ -1,3 +1,7 @@
+# Week 5
+
+***
+
 "(...)the intuition behind the backpropagation algorithm is as follows. Given a
 training example (x(t), y(t)), we will first run a “forward pass” to compute
 all the activations throughout the network, including the output value of the
